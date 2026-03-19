@@ -1,0 +1,4 @@
+Measuring the Distance from a Ray to a Circle
+
+This example demonstrates how the ray_circle_intersect_distance function calculates the distance from a ray to the point where it first touches a 
+circle. A ray is aimed directly at the circle so the result is easy to understand. The program then prints the distance returned by the function.
